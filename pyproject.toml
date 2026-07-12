@@ -1,0 +1,17 @@
+[project]
+name = "transcript-rig-helpers"
+version = "0.1.0"
+description = "Local-only diarization/alignment helpers for transcript-rig"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "pyannote.audio>=3.3.2",
+  "huggingface_hub>=0.24.0",
+  "torch>=2.4.0",
+  "soundfile>=0.13.0",
+]
+
+[project.optional-dependencies]
+alignment = ["whisperx>=3.3.0"]
+
+[tool.uv]
+package = false

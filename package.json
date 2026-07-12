@@ -1,0 +1,27 @@
+{
+  "name": "transcript-rig",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "transcript-rig": "./src/cli.ts"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "doctor": "bun src/cli.ts doctor"
+  },
+  "dependencies": {
+    "typesense": "^2.1.0",
+    "commander": "^12.1.0",
+    "execa": "^9.6.0",
+    "xstate": "^5.21.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "prettier": "^3.6.2",
+    "typescript": "^5.8.3"
+  }
+}
